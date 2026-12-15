@@ -1,0 +1,16 @@
+feature,importance
+num__monthly_charges,0.18127713163580578
+num__total_charges,0.13729815946335125
+num__tenure,0.12365116384478228
+cat__contract_Month-to-month,0.10076294231558645
+cat__contract_One year,0.049641753052360175
+cat__contract_Two year,0.035719034998298406
+cat__internet_service_Fiber optic,0.026981550792643392
+cat__autopay_No,0.02424862686718258
+cat__autopay_Yes,0.023005415897501547
+cat__payment_method_Electronic check,0.02069627819284454
+cat__online_support_Yes,0.020129435523324295
+cat__online_support_No,0.0195478791695877
+cat__internet_service_DSL,0.019494383708388133
+cat__tech_support_Yes,0.01945750381789398
+cat__partner_Yes,0.018740297494167307
